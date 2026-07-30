@@ -1,2 +1,4 @@
-# ticket-queue-management-system
-A Queue Data Structure based on Ticket Management System implemented in C as part of the EduSkills training program.
+# Ticket Queue Management System
+
+C implementations for enqueue, dequeue, peek, capacity check, and
+waiting customer count.
